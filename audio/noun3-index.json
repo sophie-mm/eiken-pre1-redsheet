@@ -1,0 +1,143 @@
+{
+ "category": "noun3",
+ "label": "3語名詞",
+ "count": 18,
+ "files": [
+  {
+   "file": "noun3-001-018.mp3",
+   "from": 1,
+   "to": 18,
+   "voice": "Rapid Ryan",
+   "duration": 34.61,
+   "size": 276909
+  }
+ ],
+ "words": [
+  [
+   1,
+   "air traffic control",
+   0,
+   0.2,
+   1.42
+  ],
+  [
+   2,
+   "back-to-the-land movement",
+   0,
+   1.92,
+   3.445
+  ],
+  [
+   3,
+   "digital health service",
+   0,
+   3.945,
+   5.31
+  ],
+  [
+   4,
+   "digital healthcare solution",
+   0,
+   5.82,
+   7.465
+  ],
+  [
+   5,
+   "early childhood education",
+   0,
+   7.985,
+   9.39
+  ],
+  [
+   6,
+   "gross domestic product",
+   0,
+   9.89,
+   11.425
+  ],
+  [
+   7,
+   "horse chestnut tree",
+   0,
+   11.925,
+   13.17
+  ],
+  [
+   8,
+   "life and death",
+   0,
+   13.67,
+   15.095
+  ],
+  [
+   9,
+   "mergers and acquisitions",
+   0,
+   15.595,
+   17.36
+  ],
+  [
+   10,
+   "minimum work hour",
+   0,
+   17.865,
+   19.285
+  ],
+  [
+   11,
+   "odds and ends",
+   0,
+   19.785,
+   21.05
+  ],
+  [
+   12,
+   "personal health data",
+   0,
+   21.55,
+   22.8
+  ],
+  [
+   13,
+   "school guidance counselor",
+   0,
+   23.3,
+   24.885
+  ],
+  [
+   14,
+   "student ID card",
+   0,
+   25.385,
+   26.67
+  ],
+  [
+   15,
+   "universal basic income",
+   0,
+   27.175,
+   28.695
+  ],
+  [
+   16,
+   "ups and downs",
+   0,
+   29.195,
+   30.485
+  ],
+  [
+   17,
+   "wastewater treatment system",
+   0,
+   30.985,
+   32.53
+  ],
+  [
+   18,
+   "work-life balance",
+   0,
+   33.035,
+   34.25
+  ]
+ ]
+}

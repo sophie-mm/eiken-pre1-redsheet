@@ -1,0 +1,87 @@
+{
+ "category": "nounphrase",
+ "label": "名詞句",
+ "count": 10,
+ "files": [
+  {
+   "file": "nounphrase-001-010.mp3",
+   "from": 1,
+   "to": 10,
+   "voice": "Storyteller Sam",
+   "duration": 21.26,
+   "size": 170157
+  }
+ ],
+ "words": [
+  [
+   1,
+   "center of attention",
+   0,
+   0.2,
+   2.165
+  ],
+  [
+   2,
+   "course of study",
+   0,
+   2.67,
+   3.73
+  ],
+  [
+   3,
+   "digital health management tool",
+   0,
+   4.235,
+   6.41
+  ],
+  [
+   4,
+   "letter of recommendation",
+   0,
+   6.915,
+   9.015
+  ],
+  [
+   5,
+   "quality of life",
+   0,
+   9.515,
+   11.495
+  ],
+  [
+   6,
+   "round of golf",
+   0,
+   11.99,
+   13.425
+  ],
+  [
+   7,
+   "rule of thumb",
+   0,
+   13.925,
+   15.21
+  ],
+  [
+   8,
+   "shoal of fish",
+   0,
+   15.71,
+   17.27
+  ],
+  [
+   9,
+   "slip of the tongue",
+   0,
+   17.765,
+   19.125
+  ],
+  [
+   10,
+   "waste of time",
+   0,
+   19.63,
+   20.91
+  ]
+ ]
+}

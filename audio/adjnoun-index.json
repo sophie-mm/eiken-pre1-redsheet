@@ -1,0 +1,1431 @@
+{
+ "category": "adjnoun",
+ "label": "形容詞+名詞",
+ "count": 202,
+ "files": [
+  {
+   "file": "adjnoun-001-202.mp3",
+   "from": 1,
+   "to": 202,
+   "voice": "Crisp Cole",
+   "duration": 330.05,
+   "size": 2640429
+  }
+ ],
+ "words": [
+  [
+   1,
+   "able-bodied adult",
+   0,
+   0.195,
+   1.38
+  ],
+  [
+   2,
+   "academic adviser",
+   0,
+   1.885,
+   3.0
+  ],
+  [
+   3,
+   "academic performance",
+   0,
+   3.5,
+   4.87
+  ],
+  [
+   4,
+   "academic record",
+   0,
+   5.365,
+   6.55
+  ],
+  [
+   5,
+   "academic writing",
+   0,
+   7.05,
+   8.035
+  ],
+  [
+   6,
+   "administrative task",
+   0,
+   8.585,
+   9.845
+  ],
+  [
+   7,
+   "advanced placement",
+   0,
+   10.345,
+   11.555
+  ],
+  [
+   8,
+   "aging population",
+   0,
+   12.055,
+   13.32
+  ],
+  [
+   9,
+   "agricultural pollution",
+   0,
+   13.825,
+   15.235
+  ],
+  [
+   10,
+   "armed forces",
+   0,
+   15.78,
+   16.885
+  ],
+  [
+   11,
+   "bacterial infection",
+   0,
+   17.385,
+   18.735
+  ],
+  [
+   12,
+   "basic necessity",
+   0,
+   19.235,
+   20.46
+  ],
+  [
+   13,
+   "behavioral science",
+   0,
+   20.96,
+   22.26
+  ],
+  [
+   14,
+   "centralized generation",
+   0,
+   22.76,
+   24.28
+  ],
+  [
+   15,
+   "chemical bond",
+   0,
+   24.775,
+   25.95
+  ],
+  [
+   16,
+   "chief engineer",
+   0,
+   26.45,
+   27.41
+  ],
+  [
+   17,
+   "chief executive",
+   0,
+   27.905,
+   29.1
+  ],
+  [
+   18,
+   "collective farm",
+   0,
+   29.615,
+   30.805
+  ],
+  [
+   19,
+   "connecting flight",
+   0,
+   31.31,
+   32.43
+  ],
+  [
+   20,
+   "cultural difference",
+   0,
+   32.95,
+   34.195
+  ],
+  [
+   21,
+   "dairy product",
+   0,
+   34.7,
+   35.885
+  ],
+  [
+   22,
+   "deep dive",
+   0,
+   36.38,
+   37.385
+  ],
+  [
+   23,
+   "dietary choice",
+   0,
+   37.895,
+   39.09
+  ],
+  [
+   24,
+   "digestive system",
+   0,
+   39.59,
+   40.79
+  ],
+  [
+   25,
+   "digital age",
+   0,
+   41.265,
+   42.335
+  ],
+  [
+   26,
+   "direct flight",
+   0,
+   42.835,
+   43.805
+  ],
+  [
+   27,
+   "distributed generation",
+   0,
+   44.305,
+   45.79
+  ],
+  [
+   28,
+   "down payment",
+   0,
+   46.285,
+   47.13
+  ],
+  [
+   29,
+   "drop-off point",
+   0,
+   47.63,
+   48.605
+  ],
+  [
+   30,
+   "dry cleaning",
+   0,
+   49.105,
+   50.05
+  ],
+  [
+   31,
+   "dual citizenship",
+   0,
+   50.55,
+   51.915
+  ],
+  [
+   32,
+   "due date",
+   0,
+   52.425,
+   53.215
+  ],
+  [
+   33,
+   "early hours",
+   0,
+   53.72,
+   54.65
+  ],
+  [
+   34,
+   "economic activity",
+   0,
+   55.155,
+   56.295
+  ],
+  [
+   35,
+   "economic crisis",
+   0,
+   56.795,
+   58.045
+  ],
+  [
+   36,
+   "economic downturn",
+   0,
+   58.545,
+   59.825
+  ],
+  [
+   37,
+   "economic effect",
+   0,
+   60.33,
+   61.485
+  ],
+  [
+   38,
+   "economic harm",
+   0,
+   61.985,
+   62.985
+  ],
+  [
+   39,
+   "economic insecurity",
+   0,
+   63.49,
+   64.925
+  ],
+  [
+   40,
+   "economic reality",
+   0,
+   65.43,
+   66.75
+  ],
+  [
+   41,
+   "economic stimulus",
+   0,
+   67.255,
+   68.475
+  ],
+  [
+   42,
+   "educational institution",
+   0,
+   68.975,
+   70.435
+  ],
+  [
+   43,
+   "educational standard",
+   0,
+   70.935,
+   72.23
+  ],
+  [
+   44,
+   "educational theory",
+   0,
+   72.73,
+   73.835
+  ],
+  [
+   45,
+   "electric bill",
+   0,
+   74.335,
+   75.21
+  ],
+  [
+   46,
+   "endangered species",
+   0,
+   75.71,
+   77.12
+  ],
+  [
+   47,
+   "environmental activist",
+   0,
+   77.6,
+   79.09
+  ],
+  [
+   48,
+   "environmental initiative",
+   0,
+   79.59,
+   81.115
+  ],
+  [
+   49,
+   "equal rights",
+   0,
+   81.63,
+   82.63
+  ],
+  [
+   50,
+   "essential service",
+   0,
+   83.135,
+   84.29
+  ],
+  [
+   51,
+   "extra credit",
+   0,
+   84.79,
+   85.57
+  ],
+  [
+   52,
+   "false alarm",
+   0,
+   86.08,
+   87.085
+  ],
+  [
+   53,
+   "fatty acid",
+   0,
+   87.58,
+   88.55
+  ],
+  [
+   54,
+   "first choice",
+   0,
+   89.02,
+   89.92
+  ],
+  [
+   55,
+   "first-time buyer",
+   0,
+   90.39,
+   91.47
+  ],
+  [
+   56,
+   "folic acid",
+   0,
+   91.975,
+   93.055
+  ],
+  [
+   57,
+   "foreign earned income",
+   0,
+   93.525,
+   95.065
+  ],
+  [
+   58,
+   "four-wheel drive",
+   0,
+   95.54,
+   96.65
+  ],
+  [
+   59,
+   "free radical",
+   0,
+   97.115,
+   98.12
+  ],
+  [
+   60,
+   "fresh air",
+   0,
+   98.6,
+   99.47
+  ],
+  [
+   61,
+   "full refund",
+   0,
+   99.97,
+   100.96
+  ],
+  [
+   62,
+   "general public",
+   0,
+   101.46,
+   102.54
+  ],
+  [
+   63,
+   "genetic background",
+   0,
+   103.04,
+   104.285
+  ],
+  [
+   64,
+   "giant squid",
+   0,
+   104.785,
+   105.935
+  ],
+  [
+   65,
+   "global warming",
+   0,
+   106.435,
+   107.315
+  ],
+  [
+   66,
+   "great white shark",
+   0,
+   107.815,
+   109.1
+  ],
+  [
+   67,
+   "hard work",
+   0,
+   109.575,
+   110.305
+  ],
+  [
+   68,
+   "herbal remedy",
+   0,
+   110.82,
+   111.74
+  ],
+  [
+   69,
+   "high jump",
+   0,
+   112.24,
+   113.02
+  ],
+  [
+   70,
+   "high-resolution TV",
+   0,
+   113.505,
+   114.875
+  ],
+  [
+   71,
+   "higher education",
+   0,
+   115.375,
+   116.455
+  ],
+  [
+   72,
+   "hostile architecture",
+   0,
+   116.955,
+   118.345
+  ],
+  [
+   73,
+   "hourly pay",
+   0,
+   118.845,
+   119.71
+  ],
+  [
+   74,
+   "human computer",
+   0,
+   120.22,
+   121.335
+  ],
+  [
+   75,
+   "human resources",
+   0,
+   121.84,
+   123.02
+  ],
+  [
+   76,
+   "immune response",
+   0,
+   123.525,
+   124.64
+  ],
+  [
+   77,
+   "immune system",
+   0,
+   125.145,
+   126.07
+  ],
+  [
+   78,
+   "infectious disease",
+   0,
+   126.58,
+   127.85
+  ],
+  [
+   79,
+   "intentional community",
+   0,
+   128.35,
+   129.755
+  ],
+  [
+   80,
+   "interior decorator",
+   0,
+   130.255,
+   131.595
+  ],
+  [
+   81,
+   "interior highland",
+   0,
+   132.095,
+   133.345
+  ],
+  [
+   82,
+   "internal organ",
+   0,
+   133.85,
+   134.925
+  ],
+  [
+   83,
+   "international law",
+   0,
+   135.425,
+   136.65
+  ],
+  [
+   84,
+   "international student",
+   0,
+   137.155,
+   138.5
+  ],
+  [
+   85,
+   "invasive species",
+   0,
+   139.005,
+   140.245
+  ],
+  [
+   86,
+   "legal resident",
+   0,
+   140.745,
+   141.83
+  ],
+  [
+   87,
+   "light plane",
+   0,
+   142.33,
+   143.355
+  ],
+  [
+   88,
+   "living costs",
+   0,
+   143.86,
+   144.83
+  ],
+  [
+   89,
+   "living space",
+   0,
+   145.33,
+   146.39
+  ],
+  [
+   90,
+   "local economy",
+   0,
+   146.89,
+   147.935
+  ],
+  [
+   91,
+   "local government",
+   0,
+   148.44,
+   149.51
+  ],
+  [
+   92,
+   "long hours",
+   0,
+   150.01,
+   151.32
+  ],
+  [
+   93,
+   "low frequency",
+   0,
+   151.825,
+   152.895
+  ],
+  [
+   94,
+   "low-income American",
+   0,
+   153.395,
+   155.03
+  ],
+  [
+   95,
+   "luxury item",
+   0,
+   155.53,
+   156.73
+  ],
+  [
+   96,
+   "magnetic field",
+   0,
+   157.26,
+   158.36
+  ],
+  [
+   97,
+   "make-up test",
+   0,
+   158.86,
+   159.815
+  ],
+  [
+   98,
+   "manned flight",
+   0,
+   160.315,
+   161.465
+  ],
+  [
+   99,
+   "massive open online course",
+   0,
+   161.965,
+   164.165
+  ],
+  [
+   100,
+   "medical decision-making",
+   0,
+   164.66,
+   166.07
+  ],
+  [
+   101,
+   "medical examination",
+   0,
+   166.57,
+   167.965
+  ],
+  [
+   102,
+   "medical institution",
+   0,
+   168.475,
+   169.95
+  ],
+  [
+   103,
+   "mental health",
+   0,
+   170.45,
+   171.25
+  ],
+  [
+   104,
+   "mental illness",
+   0,
+   171.745,
+   172.905
+  ],
+  [
+   105,
+   "midterm exam",
+   0,
+   173.4,
+   174.53
+  ],
+  [
+   106,
+   "military service",
+   0,
+   175.03,
+   176.225
+  ],
+  [
+   107,
+   "minimum order",
+   0,
+   176.73,
+   177.7
+  ],
+  [
+   108,
+   "minimum wage",
+   0,
+   178.2,
+   179.36
+  ],
+  [
+   109,
+   "mixed feelings",
+   0,
+   179.865,
+   181.58
+  ],
+  [
+   110,
+   "mock battle",
+   0,
+   182.08,
+   183.055
+  ],
+  [
+   111,
+   "molecular biology",
+   0,
+   183.555,
+   184.97
+  ],
+  [
+   112,
+   "monthly fee",
+   0,
+   185.5,
+   186.775
+  ],
+  [
+   113,
+   "monthly payment",
+   0,
+   187.275,
+   188.345
+  ],
+  [
+   114,
+   "moral value",
+   0,
+   188.845,
+   189.97
+  ],
+  [
+   115,
+   "multinational corporation",
+   0,
+   190.47,
+   192.13
+  ],
+  [
+   116,
+   "musical instrument",
+   0,
+   192.63,
+   193.83
+  ],
+  [
+   117,
+   "national anthem",
+   0,
+   194.33,
+   195.305
+  ],
+  [
+   118,
+   "Native American",
+   0,
+   195.78,
+   196.75
+  ],
+  [
+   119,
+   "native peoples",
+   0,
+   197.245,
+   198.215
+  ],
+  [
+   120,
+   "natural disaster",
+   0,
+   198.72,
+   200.01
+  ],
+  [
+   121,
+   "natural habitat",
+   0,
+   200.505,
+   201.715
+  ],
+  [
+   122,
+   "natural medication",
+   0,
+   202.215,
+   203.58
+  ],
+  [
+   123,
+   "natural resource",
+   0,
+   204.08,
+   205.42
+  ],
+  [
+   124,
+   "nonresident alien",
+   0,
+   205.92,
+   207.455
+  ],
+  [
+   125,
+   "on-the-job training",
+   0,
+   207.955,
+   209.07
+  ],
+  [
+   126,
+   "one-hit wonder",
+   0,
+   209.57,
+   210.72
+  ],
+  [
+   127,
+   "one-way ticket",
+   0,
+   211.22,
+   212.305
+  ],
+  [
+   128,
+   "online platform",
+   0,
+   212.805,
+   213.98
+  ],
+  [
+   129,
+   "open water",
+   0,
+   214.495,
+   215.275
+  ],
+  [
+   130,
+   "operating room",
+   0,
+   215.775,
+   216.655
+  ],
+  [
+   131,
+   "operating system",
+   0,
+   217.155,
+   218.155
+  ],
+  [
+   132,
+   "organic matter",
+   0,
+   218.655,
+   219.685
+  ],
+  [
+   133,
+   "outside world",
+   0,
+   220.185,
+   221.195
+  ],
+  [
+   134,
+   "overnight delivery",
+   0,
+   221.7,
+   222.685
+  ],
+  [
+   135,
+   "oxidative stress",
+   0,
+   223.19,
+   224.44
+  ],
+  [
+   136,
+   "part-time job",
+   0,
+   224.955,
+   225.93
+  ],
+  [
+   137,
+   "personal check",
+   0,
+   226.435,
+   227.25
+  ],
+  [
+   138,
+   "pharmaceutical industry",
+   0,
+   227.75,
+   228.9
+  ],
+  [
+   139,
+   "physical facility",
+   0,
+   229.37,
+   230.46
+  ],
+  [
+   140,
+   "physical response",
+   0,
+   230.955,
+   232.08
+  ],
+  [
+   141,
+   "picky eater",
+   0,
+   232.585,
+   233.465
+  ],
+  [
+   142,
+   "plant-based diet",
+   0,
+   233.965,
+   235.29
+  ],
+  [
+   143,
+   "political party",
+   0,
+   235.79,
+   236.81
+  ],
+  [
+   144,
+   "political scientist",
+   0,
+   237.33,
+   238.485
+  ],
+  [
+   145,
+   "popular culture",
+   0,
+   238.99,
+   239.97
+  ],
+  [
+   146,
+   "positional play",
+   0,
+   240.47,
+   241.575
+  ],
+  [
+   147,
+   "private school",
+   0,
+   242.08,
+   242.905
+  ],
+  [
+   148,
+   "protected area",
+   0,
+   243.395,
+   244.555
+  ],
+  [
+   149,
+   "public confidence",
+   0,
+   245.06,
+   246.16
+  ],
+  [
+   150,
+   "public health",
+   0,
+   246.66,
+   247.43
+  ],
+  [
+   151,
+   "public housing",
+   0,
+   247.935,
+   248.74
+  ],
+  [
+   152,
+   "public official",
+   0,
+   249.275,
+   250.155
+  ],
+  [
+   153,
+   "public safety",
+   0,
+   250.69,
+   251.53
+  ],
+  [
+   154,
+   "public school",
+   0,
+   252.03,
+   252.86
+  ],
+  [
+   155,
+   "public space",
+   0,
+   253.38,
+   254.325
+  ],
+  [
+   156,
+   "public support",
+   0,
+   254.82,
+   255.79
+  ],
+  [
+   157,
+   "public transportation",
+   0,
+   256.295,
+   257.525
+  ],
+  [
+   158,
+   "raw material",
+   0,
+   258.025,
+   259.04
+  ],
+  [
+   159,
+   "real estate",
+   0,
+   259.54,
+   260.43
+  ],
+  [
+   160,
+   "remote consultation",
+   0,
+   260.93,
+   262.29
+  ],
+  [
+   161,
+   "rental income",
+   0,
+   262.815,
+   263.775
+  ],
+  [
+   162,
+   "repeat customer",
+   0,
+   264.29,
+   265.46
+  ],
+  [
+   163,
+   "respiratory failure",
+   0,
+   265.98,
+   267.335
+  ],
+  [
+   164,
+   "roadside assistance",
+   0,
+   267.835,
+   269.18
+  ],
+  [
+   165,
+   "sailing ship",
+   0,
+   269.68,
+   270.545
+  ],
+  [
+   166,
+   "scenic route",
+   0,
+   271.045,
+   272.01
+  ],
+  [
+   167,
+   "scheduled maintenance",
+   0,
+   272.515,
+   273.905
+  ],
+  [
+   168,
+   "scientific community",
+   0,
+   274.41,
+   275.565
+  ],
+  [
+   169,
+   "semidesert area",
+   0,
+   276.065,
+   277.385
+  ],
+  [
+   170,
+   "senior citizen",
+   0,
+   277.885,
+   278.995
+  ],
+  [
+   171,
+   "set menu",
+   0,
+   279.49,
+   280.305
+  ],
+  [
+   172,
+   "sixth taste",
+   0,
+   280.805,
+   282.165
+  ],
+  [
+   173,
+   "social insect",
+   0,
+   282.665,
+   283.955
+  ],
+  [
+   174,
+   "social media",
+   0,
+   284.47,
+   285.46
+  ],
+  [
+   175,
+   "social medication",
+   0,
+   285.965,
+   287.315
+  ],
+  [
+   176,
+   "social program",
+   0,
+   287.83,
+   288.98
+  ],
+  [
+   177,
+   "social security",
+   0,
+   289.48,
+   290.64
+  ],
+  [
+   178,
+   "solar calendar",
+   0,
+   291.14,
+   292.25
+  ],
+  [
+   179,
+   "solar panel",
+   0,
+   292.75,
+   293.635
+  ],
+  [
+   180,
+   "solar system",
+   0,
+   294.14,
+   295.095
+  ],
+  [
+   181,
+   "standard procedure",
+   0,
+   295.595,
+   296.93
+  ],
+  [
+   182,
+   "studded tire",
+   0,
+   297.435,
+   298.61
+  ],
+  [
+   183,
+   "stumbling block",
+   0,
+   299.11,
+   300.25
+  ],
+  [
+   184,
+   "teaching staff",
+   0,
+   300.74,
+   301.655
+  ],
+  [
+   185,
+   "technological development",
+   0,
+   302.155,
+   303.695
+  ],
+  [
+   186,
+   "the real world",
+   0,
+   304.195,
+   305.39
+  ],
+  [
+   187,
+   "third place",
+   0,
+   305.895,
+   306.665
+  ],
+  [
+   188,
+   "to-do list",
+   0,
+   307.17,
+   308.19
+  ],
+  [
+   189,
+   "top marks",
+   0,
+   308.69,
+   309.6
+  ],
+  [
+   190,
+   "trading company",
+   0,
+   310.1,
+   311.06
+  ],
+  [
+   191,
+   "two-digit system",
+   0,
+   311.55,
+   312.715
+  ],
+  [
+   192,
+   "urban area",
+   0,
+   313.215,
+   314.08
+  ],
+  [
+   193,
+   "urban design",
+   0,
+   314.58,
+   315.445
+  ],
+  [
+   194,
+   "urban planning",
+   0,
+   315.945,
+   316.81
+  ],
+  [
+   195,
+   "visual learner",
+   0,
+   317.31,
+   318.48
+  ],
+  [
+   196,
+   "volcanic eruption",
+   0,
+   318.98,
+   320.315
+  ],
+  [
+   197,
+   "warning sign",
+   0,
+   320.815,
+   321.855
+  ],
+  [
+   198,
+   "wet wipe",
+   0,
+   322.355,
+   323.085
+  ],
+  [
+   199,
+   "working class",
+   0,
+   323.585,
+   324.67
+  ],
+  [
+   200,
+   "working holiday",
+   0,
+   325.17,
+   326.26
+  ],
+  [
+   201,
+   "working hours",
+   0,
+   326.76,
+   327.8
+  ],
+  [
+   202,
+   "worst-case scenario",
+   0,
+   328.305,
+   329.705
+  ]
+ ]
+}
